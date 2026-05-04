@@ -1,10 +1,10 @@
-package com.yourapp.viewmodel
+package com.haka.viewmodel
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.yourapp.data.model.Budget
-import com.yourapp.data.repository.BudgetRepository
-import com.yourapp.data.repository.TransactionRepository
+import com.haka.data.model.Budget
+import com.haka.data.repository.BudgetRepository
+import com.haka.data.repository.TransactionRepository
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
